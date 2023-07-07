@@ -5,7 +5,7 @@ Before proceeding with the installation, ensure that you have the following requ
 
 Follow these steps to install and set up the bot:
 
-1. Copy the content of the `bot.py` file.
+1. Copy the content of the [bot.py](https://github.com/Berry-13/LibreChat-DiscordBot/blob/main/bot.py) file.
 
 **Note: Do not clone the repository for any reason!**
 
