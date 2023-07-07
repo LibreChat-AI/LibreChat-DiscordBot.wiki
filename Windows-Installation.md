@@ -1,5 +1,3 @@
-# Windows Installation
-
 Before proceeding with the installation, ensure that you have the following requirements:
 
 - Python 3.7 or higher installed
