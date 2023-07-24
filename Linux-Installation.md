@@ -1,7 +1,7 @@
 Before proceeding with the installation, make sure you have the following requirements:
 
 - Python 3.7 or higher installed
-- Docker and Docker Compose installed on your server
+- Docker installed on your server
 
 Follow these steps to install and set up the bot:
 
