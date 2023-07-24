@@ -1,5 +1,5 @@
 ## Install Docker
-1. On Windows, download Docker Desktop from [here](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_location=module). On Linux, type `sudo apt install docker.io && apt install docker-compose`.
+1. On Windows, download Docker Desktop from [here](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_location=module). On Linux, type `sudo apt install docker.io -y`.
 
 ***
 
