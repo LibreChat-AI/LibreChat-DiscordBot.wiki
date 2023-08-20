@@ -10,7 +10,7 @@ Before proceeding with the installation, ensure that you have the following requ
 
 4. Reset the token and copy it to a safe place.
 
-5. In the `bot_config.py` file, replace the following variables with the obtained values:
+5. In the `bot_config.py` file, replace the following variable with the obtained values:
 
    ```python
    TOKEN = 'your-discord-bot-token'
