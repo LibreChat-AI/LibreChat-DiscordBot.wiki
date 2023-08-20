@@ -1,7 +1,5 @@
 # Welcome to LibreChat-DiscorBot wiki
 
-## [Docker 🐳](https://github.com/Berry-13/LibreChat-DiscordBot/wiki/Docker-Installation🐳) (WIP)
-
 ## [Windows 💙](https://github.com/Berry-13/LibreChat-DiscordBot/wiki/Windows-Installation)
 
 ## [Linux 🐧](https://github.com/Berry-13/LibreChat-DiscordBot/wiki/Linux-Installation)
