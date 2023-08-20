@@ -13,4 +13,4 @@
 
 ## Run Docker!
 
-5. Run the following command in the terminal: `docker run -d -e TOKEN="your-token" -e USER_ID="your-user-id" berry13/librechat-discordbot`
+5. Run the following command in the terminal: `docker run -d -e TOKEN="your-token"`
