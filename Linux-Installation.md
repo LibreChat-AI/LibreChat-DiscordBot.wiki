@@ -33,7 +33,7 @@ Follow these steps to install and set up the bot:
 
 10. Run the bot by executing `python3 bot.py` in the terminal.
 
-11. An invite link will be generated and displayed in the console; you can use it to invite the bot to your private discord server
+11. An invite link will be generated and displayed in the console, you can use it to invite the bot to your private discord server
 
 ## Use PM2 to keep the bot always active
 
