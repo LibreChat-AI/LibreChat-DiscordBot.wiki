@@ -1,5 +1,3 @@
-## How to Use
-
 Here is a list of commands and their functions:
 
 ### 📞 **/ping**
