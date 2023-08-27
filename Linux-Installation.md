@@ -25,3 +25,12 @@ Follow these steps to install and set up the bot:
 
 8. Run the bot by executing `python3 bot.py` in the terminal.
 
+## Use PM2 to keep the bot always active
+
+1. Install PM2 with `npm install pm2 -g`
+
+2. Start bot.py using `pm2 start bot.py --interpreter python`
+
+At this point, PM2 will handle your bot.py script. PM2's feature includes automatic restart on crashes, which will keep your Python bot running a lot easier.
+
+**Note**: For Python3, you may need to specify python3 instead of python in the command.
