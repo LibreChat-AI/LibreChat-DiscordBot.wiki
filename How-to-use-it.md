@@ -46,3 +46,7 @@ Here is a list of commands and their functions:
    - **Start**: Start the LibreChat server locally.
    - **Stop**: Stop the local LibreChat server.
    - **Update**: Update the local LibreChat server.
+
+---
+
+>⚠️ Warning: When using this bot, exercise caution with command permissions. It is strongly recommended to limit bot command permissions to yourself or trusted individuals. We advise using the bot on a private discord server to minimize risks. This precaution is crucial as certain commands allow manipulating the .env file, and have the potential to expose sensitive API keys.
