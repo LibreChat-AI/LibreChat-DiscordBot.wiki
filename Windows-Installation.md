@@ -32,3 +32,11 @@ Before proceeding with the installation, ensure that you have the following requ
 8. Run the bot by opening the command prompt, navigating to the folder containing `bot.py`, and executing the following command: `python bot.py`
 
 9. An invite link will be generated and displayed in the console, use it to invite the bot to your private discord server
+
+## Use PM2 to keep the bot always active (Optional)
+
+1. Install PM2 with `npm install pm2 -g`
+
+2. Start bot.py using `pm2 start bot.py --interpreter python`
+
+At this point, PM2 will handle your bot.py script. PM2's feature includes automatic restart on crashes, which will keep your Python bot running a lot easier.
