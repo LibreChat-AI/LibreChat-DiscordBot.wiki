@@ -2,7 +2,7 @@ Before proceeding with the installation, make sure you have the following requir
 
 - Python 3.10 or higher installed
 
-Follow these steps to install and set up the bot:
+## Install and set up the bot
 
 1. Install git [here](https://git-scm.com/download)
 
@@ -43,4 +43,8 @@ Follow these steps to install and set up the bot:
 
 At this point, PM2 will handle your bot.py script. PM2's feature includes automatic restart on crashes, which will keep your Python bot running a lot easier.
 
-**Note**: For Python3, you may need to specify python3 instead of python in the command.
+- **Note**: For Python3, you may need to specify python3 instead of python in the command.
+
+---
+
+>⚠️ Warning: When using this bot, exercise caution with command permissions. It is strongly recommended to limit bot command permissions to yourself or trusted individuals. We advise using the bot on a private discord server to minimize risks. This precaution is crucial as certain commands allow manipulating the .env file, and have the potential to expose sensitive API keys.
