@@ -1,19 +1,28 @@
 Before proceeding with the installation, ensure that you have the following requirements:
 
-- Python 3.7 or higher installed
+- Python 3.10 or higher installed
 
 ## Follow these steps to install and set up the bot:
 
 1. Install git [here](https://git-scm.com/download)
 2. Clone the repository with `git clone http://github.com/Berry-13/LibreChat-DiscordBot.git`
-3. Visit [this link](https://discord.com/developers/applications) and create an application. Navigate to the Bot section, scroll down until you find "Privileged Gateway Intents," and enable PRESENCE INTENT, SERVER MEMBERS INTENT, and MESSAGE CONTENT INTENT.
+3. Go to the [Discord Developer Portal](https://discord.com/developers/applications), create an application and name it. (You can use the included `bot_icon.png` for the bot icon if you want)
 
-4. Reset the token and copy it to a safe place.
+4. Select the `Bot` tab. Reset the token and copy it to a safe place.
 
-5. In the `bot_config.py` file, replace the following variable with the obtained values:
+  ![image](https://github.com/Berry-13/LibreChat-DiscordBot/assets/32828263/38893de4-b167-40cd-9026-d1da7545563d)
+
+5. Select the OAuth2 tab. Copy the Client_ID to a safe place
+
+  ![image](https://github.com/Berry-13/LibreChat-DiscordBot/assets/32828263/0d56ff21-f6d8-42a5-9157-7e0b42392d3a)
+
+6. Rename `bot_config.py.example` to `bot_config.py`
+
+7. In `bot_config.py`, replace the following variables with the obtained values:
 
    ```python
    TOKEN = 'your-discord-bot-token'
+   CLIENT_ID = 'your-discord-bot-client-ID'
    ```
 
 6. Save the file by pressing Ctrl+S.
@@ -21,3 +30,5 @@ Before proceeding with the installation, ensure that you have the following requ
 7. Install all dependencies with `pip install -r requirements.txt` in the command prompt.
 
 8. Run the bot by opening the command prompt, navigating to the folder containing `bot.py`, and executing the following command: `python bot.py`
+
+9. An invite link will be generated and displayed in the console, use it to invite the bot to your private discord server
