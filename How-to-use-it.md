@@ -2,26 +2,49 @@
 
 Here is a list of commands and their functions:
 
-### /docker 🐳
+### 📞 **/ping**
+   
+  Ping the bot
+   - Quickly assess the bot's latency, displayed in milliseconds.
 
-Start, stops, updates, and provides information about the LibreChat Docker installation (**normal installation**).
+### 🌐 **/librechat**
+   
+  Explore LibreChat URLs
+   - Instantly access key LibreChat resources, including GitHub, Documentation, Discord, and YouTube.
 
-### /docker-single 🐳
+### 📂 **/path**
 
-Start, stops, updates, and provides information about the LibreChat Docker installation (**single docker installation**).
+  Configure the LibreChat path
+   - Set the path for the LibreChat folder.
+   - Utilize either an absolute path format (e.g., `C:\LibreChat`) or a relative path format (relative to the bot folder, e.g., `../LibreChat`).
 
-### /local 💻
+### ⚙️ **/env**
 
-Start, stops, updates, and provides information about the LibreChat local installation (**npm installation**).
+  Manage the .env file
+   - **Download**: Retrieve a copy of the `.env` file from the LibreChat folder.
+   - **Upload**: Replace the current `.env` file with a new one. **A backup of the current file will be created**. (You need to provide the file when calling `/env`)
+   - **Restore**: Restore the backup of the `.env` file and delete the current one.
+   - **Example**: Obtain the `.env.example` from the LibreChat folder.
 
-### /path 📂
+### 🐳 **/docker**
 
-Configures the path (i.e., location) of the root folder of LibreChat.
+  Regular Docker commands
+   - **Start**: Start the Docker container.
+   - **Stop**: Stop the Docker container.
+   - **Update**: Update the LibreChat server.
+   - **Status**: Display the status of all Docker containers.
 
-### /librechat 🌐
+### 🐳 **/docker-single**
 
-Provides useful information about LibreChat, including links to GitHub, Discord, Docs, YouTube, and this repository.
+  Docker commands for `single-compose.yml` (Same as the regular Docker commands but specific to the `single-compose.yml` configuration.)
+   - **Start**: Start the Docker container.
+   - **Stop**: Stop the Docker container.
+   - **Update**: Update the LibreChat server.
+   - **Status**: Display the status of all Docker containers.
 
-### /ping 📞
+### 💻 **/local**
 
-Performs a check to verify if the bot is functioning by sending the latency ping between the user and the bot.
+  Commands for local LibreChat install
+   - **Start**: Start the LibreChat server locally.
+   - **Stop**: Stop the local LibreChat server.
+   - **Update**: Update the local LibreChat server.
