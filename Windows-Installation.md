@@ -2,7 +2,7 @@ Before proceeding with the installation, ensure that you have the following requ
 
 - Python 3.10 or higher installed
 
-## Install and set up the bot:
+## Install and set up the bot
 
 1. Install git [here](https://git-scm.com/download)
 2. Clone the repository with `git clone http://github.com/Berry-13/LibreChat-DiscordBot.git`
